@@ -1,0 +1,17 @@
+use_default_settings: true
+
+general:
+  instance_name: INTELLIWATCH Search
+  debug: false
+
+search:
+  safe_search: 1
+  default_lang: all
+  formats:
+    - html
+    - json
+
+server:
+  limiter: false
+  public_instance: false
+  image_proxy: false
